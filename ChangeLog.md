@@ -20,6 +20,19 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 
 ***
 
+## [0.4.2]
+
+### Added
+
+- Added example for finding/changing baud rate
+- Added documentation on changes since firmware update within the Doxygen notes
+
+### Fixed
+
+- Fixed the isMeasurementComplete() function for the latest firmware.
+
+***
+
 ## [0.4.1]
 
 ### Fixed
@@ -152,9 +165,10 @@ Initial release
 
 ***
 
-[Unreleased]: https://github.com/EnviroDIY/ANBSensorsModbus/compare/v0.4.1...HEAD
+[Unreleased]: https://github.com/EnviroDIY/ANBSensorsModbus/compare/v0.4.2...HEAD
+[0.4.2]: https://github.com/EnviroDIY/ANBSensorsModbus/releases/tag/v0.4.2
 [0.4.1]: https://github.com/EnviroDIY/ANBSensorsModbus/releases/tag/v0.4.1
-[0.4.0]: https://github.com/EnviroDIY/ANBSensorsModbus/releases/tag/v0.4.1
+[0.4.0]: https://github.com/EnviroDIY/ANBSensorsModbus/releases/tag/v0.4.0
 [0.3.0]: https://github.com/EnviroDIY/ANBSensorsModbus/releases/tag/v0.3.0
 [0.2.6]: https://github.com/EnviroDIY/ANBSensorsModbus/releases/tag/v0.2.6
 [0.2.5]: https://github.com/EnviroDIY/ANBSensorsModbus/releases/tag/v0.2.5
